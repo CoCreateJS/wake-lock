@@ -1,3 +1,18 @@
+# [2.0.0](https://github.com/CoCreateJS/wake-lock/compare/v1.0.0...v2.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([32528df](https://github.com/CoCreateJS/wake-lock/commit/32528df417c25b132dcefc62e90d079c2d834ff8))
+
+
+### Bug Fixes
+
+* upgrade CoCreate dependencies to v2 ([e7bd8b8](https://github.com/CoCreateJS/wake-lock/commit/e7bd8b862772a66b6b240a8ba2f7619f9664d0ef))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 # 1.0.0 (2026-11-02)
 
 
