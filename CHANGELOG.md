@@ -1,3 +1,10 @@
+## [2.0.1](https://github.com/CoCreateJS/wake-lock/compare/v2.0.0...v2.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* update dependencies and release automation ([e64b59b](https://github.com/CoCreateJS/wake-lock/commit/e64b59be6514a926e25940679224f2bcbbd57a60))
+
 # [2.0.0](https://github.com/CoCreateJS/wake-lock/compare/v1.0.0...v2.0.0) (2026-12-04)
 
 
